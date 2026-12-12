@@ -1,0 +1,6 @@
+.lake/
+.local/
+.clean/
+*.olean
+*.ilean
+*.olean.*

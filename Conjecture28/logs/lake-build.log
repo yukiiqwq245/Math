@@ -1,0 +1,96 @@
+✔ [2903/2949] Built HKV28.Counts (17s)
+✔ [2904/2949] Built HKV28.Walk (4.7s)
+✔ [2905/2949] Built HKV28.Lifts (6.2s)
+✔ [2906/2949] Built HKV28.Balls (3.1s)
+✔ [2907/2949] Built HKV28.Types (3.3s)
+✔ [2908/2949] Built HKV28.Edge (4.1s)
+✔ [2909/2949] Built HKV28.Chart (2.9s)
+✔ [2910/2949] Built HKV28.Network (3.9s)
+✔ [2911/2949] Built HKV28.Bits (4.3s)
+✔ [2912/2949] Built HKV28.Quota (4.4s)
+✔ [2913/2949] Built HKV28.Kernel (4.8s)
+✔ [2914/2949] Built HKV28.Profiles (5.9s)
+✔ [2915/2949] Built HKV28.Polar (6.2s)
+✔ [2916/2949] Built HKV28.Normalize (4.4s)
+✔ [2917/2949] Built HKV28.BooleanPolar (4.7s)
+✔ [2918/2949] Built HKV28.Closure (5.0s)
+✔ [2919/2949] Built HKV28.StarStable (5.2s)
+✔ [2920/2949] Built HKV28.Apolar (5.8s)
+✔ [2921/2949] Built HKV28.Inputs (5.3s)
+✔ [2922/2949] Built HKV28.Pin (5.0s)
+✔ [2923/2949] Built HKV28.ContractAll (5.2s)
+✔ [2924/2949] Built HKV28.Rayleigh (10s)
+✔ [2925/2949] Built HKV28.KernelTP (9.9s)
+✔ [2926/2949] Built HKV28.Trace (5.3s)
+✔ [2927/2949] Built HKV28.Cover (5.0s)
+✔ [2928/2949] Built HKV28.KernelPoly (5.5s)
+✔ [2929/2949] Built HKV28.Double (5.7s)
+✔ [2930/2949] Built HKV28.Scores (9.4s)
+✔ [2931/2949] Built HKV28.SchwarzIter (5.1s)
+✔ [2932/2949] Built HKV28.Region (20s)
+✔ [2933/2949] Built HKV28.Local (10s)
+✔ [2934/2949] Built HKV28.Switch (12s)
+✔ [2935/2949] Built HKV28.Packing (11s)
+✔ [2936/2949] Built HKV28.Potential (10s)
+✔ [2937/2949] Built HKV28.Improve (11s)
+✔ [2938/2949] Built HKV28.MeanSlope (5.3s)
+⚠ [2939/2949] Built HKV28.Endpoints (5.4s)
+warning: HKV28/Endpoints.lean:37:0: automatically included section variable(s) unused in theorem `HKV.Net.port_nn`:
+  [Fintype E]
+  [Fintype A]
+  [Fintype S]
+  [DecidableEq E]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [Fintype A] [Fintype S] [DecidableEq E] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: HKV28/Endpoints.lean:43:0: automatically included section variable(s) unused in theorem `HKV.Net.summand_one`:
+  [Fintype A]
+  [DecidableEq E]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq E] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: HKV28/Endpoints.lean:90:0: automatically included section variable(s) unused in theorem `HKV.Net.Zt_zero`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2940/2949] Built HKV28.Exchange (5.6s)
+✔ [2941/2949] Built HKV28.Pressure (5.6s)
+⚠ [2942/2949] Built HKV28.Frequencies (5.8s)
+warning: HKV28/Frequencies.lean:57:0: automatically included section variable(s) unused in theorem `HKV.Calib.typed_size`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: HKV28/Frequencies.lean:60:0: automatically included section variable(s) unused in theorem `HKV.Calib.hist_typed`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2943/2949] Built HKV28.Conditional (11s)
+⚠ [2944/2949] Built HKV28.Surgery (13s)
+warning: HKV28/Surgery.lean:51:0: automatically included section variable(s) unused in theorem `HKV.Calib.decode`:
+  [Fintype E]
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2945/2949] Built HKV28.Many (12s)
+✔ [2946/2949] Built HKV28.Grouped (10s)
+ℹ [2947/2949] Built HKV28.Conjecture28 (9.5s)
+info: HKV28/Conjecture28.lean:82:0: 'HKV.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HKV28/Conjecture28.lean:83:0: 'HKV.coefficientwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HKV28/Conjecture28.lean:84:0: 'HKV.conjecture28' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HKV28/Conjecture28.lean:85:0: 'HKV.conjecture28_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HKV28/Conjecture28.lean:86:0: 'HKV.conjecture28_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HKV28/Conjecture28.lean:87:0: 'HKV.conjecture28_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2948/2949] Built HKV28 (8.0s)
+Build completed successfully (2949 jobs).
