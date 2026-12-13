@@ -1,0 +1,899 @@
+✔ [2239/2257] Built Schrijver.Model (8.1s)
+✔ [2240/2257] Built Schrijver.LogBounds (10s)
+✔ [2241/2257] Built Schrijver.Port (8.0s)
+✔ [2242/2262] Built Schrijver.Boxes (7.2s)
+✔ [2243/2262] Built Schrijver.TwoColour (4.1s)
+✔ [2244/2262] Built Schrijver.Across (3.8s)
+✔ [2245/2262] Built Schrijver.Mate (4.2s)
+✔ [2247/2262] Built Schrijver.Bounds (4.5s)
+✔ [2248/2262] Built Schrijver.CrossCount (3.7s)
+✔ [2250/2263] Built Schrijver.MatchingCount (3.6s)
+✔ [2252/2263] Built Schrijver.Scalar (3.7s)
+✔ [2253/2263] Built Schrijver.Character (3.7s)
+✔ [2256/2266] Built Schrijver.LoopModel (3.8s)
+✔ [2258/2306] Built Schrijver.Central (4.4s)
+✔ [2741/2772] Built Schrijver.Directed (4.3s)
+✔ [2743/2794] Built Schrijver.Reciprocity (5.4s)
+✔ [2745/2794] Built Schrijver.ClassSize (6.2s)
+✔ [2747/2795] Built Schrijver.Toggle (6.4s)
+✔ [2754/2800] Built Schrijver.Majorant (5.4s)
+✔ [2764/2808] Built Schrijver.Bits (4.4s)
+✔ [2766/2808] Built Schrijver.Angles (5.3s)
+✔ [2767/2813] Built Schrijver.Internal (4.1s)
+✔ [2769/2813] Built Schrijver.OrderedPairs (4.2s)
+✔ [2770/3066] Built Schrijver.Moments (5.3s)
+✔ [2797/3226] Built Schrijver.Mu (4.5s)
+✔ [2798/3226] Built Schrijver.OpenLog (4.5s)
+✔ [2799/3226] Built Schrijver.PairExtension (4.1s)
+✔ [2800/3226] Built Schrijver.Cut (4.0s)
+✔ [2801/3226] Built Schrijver.Transport (4.9s)
+✔ [2802/3226] Built Schrijver.Round (7.6s)
+✔ [2803/3226] Built Schrijver.PairBounds (7.6s)
+✔ [2805/3226] Built Schrijver.Remainder (7.8s)
+✔ [2806/3226] Built Schrijver.Interpolation (7.2s)
+✔ [2807/3226] Built Schrijver.PairCount (5.5s)
+✔ [2808/3226] Built Schrijver.ProdTwo (5.4s)
+✔ [2809/3226] Built Schrijver.Traffic (5.9s)
+✔ [2810/3226] Built Schrijver.Cyclic (5.0s)
+✔ [2812/3226] Built Schrijver.Triple (6.1s)
+✔ [2813/3226] Built Schrijver.RowShift (5.9s)
+✔ [2814/3226] Built Schrijver.Expansion (7.6s)
+✔ [2815/3226] Built Schrijver.EdgeEnds (7.6s)
+✔ [2816/3226] Built Schrijver.OpenDefs (7.3s)
+✔ [2817/3226] Built Schrijver.Wallis (8.1s)
+✔ [2818/3226] Built Schrijver.Terminals (3.0s)
+✔ [2819/3226] Built Schrijver.Stars (3.9s)
+✔ [2820/3226] Built Schrijver.Scores (4.9s)
+✔ [2821/3226] Built Schrijver.FiniteBounds (5.5s)
+✔ [2822/3226] Built Schrijver.Mixed (5.1s)
+✔ [2823/3226] Built Schrijver.Holder (4.6s)
+✔ [2824/3226] Built Schrijver.Normalization (4.8s)
+✔ [2825/3226] Built Schrijver.Patterns (4.5s)
+✔ [2827/3226] Built Schrijver.Separation (7.1s)
+✔ [2828/3226] Built Schrijver.Conditional (8.0s)
+✔ [2829/3226] Built Schrijver.Marked (5.6s)
+✔ [2830/3226] Built Schrijver.EdgeWeights (6.3s)
+✔ [2831/3226] Built Schrijver.PairSplit (5.1s)
+✔ [2832/3226] Built Schrijver.TailScale (4.8s)
+✔ [2833/3226] Built Schrijver.OpenSums (6.4s)
+✔ [2834/3226] Built Schrijver.OpenStep (6.3s)
+✔ [2835/3226] Built Schrijver.Choices (5.7s)
+✔ [2836/3226] Built Schrijver.WallisBound (6.6s)
+✔ [2837/3226] Built Schrijver.TwoHit (7.0s)
+✔ [2838/3226] Built Schrijver.Complement (7.7s)
+✔ [2839/3226] Built Schrijver.ScoreList (4.3s)
+✔ [2840/3226] Built Schrijver.Endpoint (4.5s)
+✔ [2841/3226] Built Schrijver.ActiveToggle (6.9s)
+✔ [2842/3226] Built Schrijver.LocalNorm (6.4s)
+✔ [2843/3226] Built Schrijver.Components (5.7s)
+✔ [2844/3226] Built Schrijver.Spread (5.3s)
+✔ [2845/3226] Built Schrijver.MarkedEnds (6.7s)
+✔ [2846/3226] Built Schrijver.FreeReserve (6.6s)
+✔ [2847/3226] Built Schrijver.ShareScale (8.3s)
+✔ [2848/3226] Built Schrijver.EdgePolynomial (8.6s)
+✔ [2849/3226] Built Schrijver.Diagonal (7.0s)
+✔ [2850/3226] Built Schrijver.Down (7.3s)
+✔ [2851/3226] Built Schrijver.Local (5.7s)
+✔ [2852/3226] Built Schrijver.Replace (5.5s)
+✔ [2853/3226] Built Schrijver.TriCycles (5.2s)
+✔ [2854/3226] Built Schrijver.Estimates (6.3s)
+✔ [2855/3226] Built Schrijver.Rows (5.2s)
+✔ [2856/3226] Built Schrijver.Mass (5.2s)
+✔ [2857/3226] Built Schrijver.ActiveMass (6.6s)
+✔ [2858/3226] Built Schrijver.PatternBound (6.1s)
+✔ [2859/3226] Built Schrijver.DegreeTwo (6.3s)
+✔ [2860/3226] Built Schrijver.BalanceMarks (5.0s)
+✔ [2861/3226] Built Schrijver.FirstPair (5.6s)
+✔ [2862/3226] Built Schrijver.FillOne (5.6s)
+✔ [2863/3226] Built Schrijver.TargetRow (5.9s)
+✔ [2864/3226] Built Schrijver.ShiftRow (6.0s)
+✔ [2865/3226] Built Schrijver.Frame (5.7s)
+✔ [2866/3226] Built Schrijver.Levels (6.2s)
+✔ [2867/3226] Built Schrijver.RunRows (7.2s)
+✔ [2868/3226] Built Schrijver.Uniform (8.5s)
+✔ [2869/3226] Built Schrijver.State (5.7s)
+✔ [2870/3226] Built Schrijver.Feasible (8.5s)
+✔ [2871/3226] Built Schrijver.Partners (4.5s)
+✔ [2872/3226] Built Schrijver.PatternCover (6.4s)
+✔ [2873/3226] Built Schrijver.MarkedBound (6.3s)
+✔ [2874/3226] Built Schrijver.ShiftPrice (5.6s)
+✔ [2875/3226] Built Schrijver.ReachBound (5.9s)
+✔ [2876/3226] Built Schrijver.MissingTriangle (5.7s)
+✔ [2877/3226] Built Schrijver.Peak (5.6s)
+✔ [2878/3226] Built Schrijver.GroupedRows (6.1s)
+✔ [2879/3226] Built Schrijver.StateCount (6.5s)
+✔ [2880/3226] Built Schrijver.Reweight (5.1s)
+✔ [2881/3226] Built Schrijver.Fibres (9.2s)
+✔ [2882/3226] Built Schrijver.RowRatio (4.0s)
+✔ [2883/3226] Built Schrijver.ScoreIndex (5.5s)
+✔ [2884/3226] Built Schrijver.FillCost (6.2s)
+✔ [2885/3226] Built Schrijver.SpecialMass (6.0s)
+✔ [2886/3226] Built Schrijver.StateFormula (6.8s)
+✔ [2887/3226] Built Schrijver.Deletion (6.6s)
+✔ [2888/3226] Built Schrijver.PairGraph (6.3s)
+✔ [2889/3226] Built Schrijver.Collect (5.7s)
+✔ [2890/3226] Built Schrijver.ActiveNetwork (5.0s)
+✔ [2891/3226] Built Schrijver.Live (5.7s)
+✔ [2892/3226] Built Schrijver.CutRows (5.6s)
+✔ [2893/3226] Built Schrijver.Certify (5.2s)
+✔ [2894/3226] Built Schrijver.GroupTerms (5.6s)
+✔ [2895/3226] Built Schrijver.PairProduct (5.4s)
+✔ [2896/3226] Built Schrijver.DummyGraph (5.3s)
+✔ [2897/3226] Built Schrijver.Single (5.5s)
+✔ [2898/3226] Built Schrijver.TerminalFn (5.2s)
+✔ [2899/3226] Built Schrijver.PairDir (8.2s)
+✔ [2900/3226] Built Schrijver.CosineNet (8.3s)
+✔ [2901/3226] Built Schrijver.Circle (5.6s)
+✔ [2902/3226] Built Schrijver.NetworkBound (5.3s)
+✔ [2903/3226] Built Schrijver.DummyCode (4.8s)
+✔ [2904/3226] Built Schrijver.OneChoice (5.5s)
+✔ [2905/3226] Built Schrijver.Integrate (4.8s)
+✔ [2906/3226] Built Schrijver.PairInverse (4.0s)
+✔ [2907/3226] Built Schrijver.Penalties (5.9s)
+✔ [2908/3226] Built Schrijver.Fourier (4.9s)
+✔ [2909/3226] Built Schrijver.ProjectCode (4.9s)
+✔ [2910/3226] Built Schrijver.OneAngle (4.9s)
+✔ [2911/3226] Built Schrijver.Amplitude (5.1s)
+✔ [2912/3226] Built Schrijver.Fast19Layer10 (74s)
+✔ [2913/3226] Built Schrijver.PairMass (5.1s)
+✔ [2914/3226] Built Schrijver.NodeEstimate (5.7s)
+✔ [2915/3226] Built Schrijver.ProductAverage (4.7s)
+✔ [2916/3226] Built Schrijver.Web (5.0s)
+✔ [2917/3226] Built Schrijver.FrameShape (4.8s)
+✔ [2918/3226] Built Schrijver.OneBound (4.9s)
+✔ [2919/3226] Built Schrijver.Kernel (4.7s)
+✔ [2920/3226] Built Schrijver.ScoreBalance (5.0s)
+✔ [2921/3226] Built Schrijver.BadPair (10s)
+✔ [2922/3226] Built Schrijver.SignMean (4.9s)
+✔ [2923/3226] Built Schrijver.FrameMass (4.2s)
+✔ [2924/3226] Built Schrijver.Special (4.4s)
+✔ [2925/3226] Built Schrijver.ScoreRest (4.4s)
+✔ [2926/3226] Built Schrijver.SignPair (4.5s)
+✔ [2927/3226] Built Schrijver.SpecialIntegral (4.2s)
+✔ [2928/3226] Built Schrijver.TwoSided (3.9s)
+✔ [2929/3226] Built Schrijver.LocalMass (4.1s)
+✔ [2930/3226] Built Schrijver.TwinBoard (4.7s)
+✔ [2931/3226] Built Schrijver.Trial (4.2s)
+✔ [2932/3226] Built Schrijver.Slide (8.7s)
+✔ [2933/3226] Built Schrijver.Tangent (5.9s)
+✔ [2934/3226] Built Schrijver.RowExtreme (5.8s)
+✔ [2935/3226] Built Schrijver.TrialMean (10s)
+✔ [2936/3226] Built Schrijver.Core (7.1s)
+✔ [2937/3226] Built Schrijver.CircleMarked (6.3s)
+✔ [2938/3226] Built Schrijver.CoreEdges (4.3s)
+✔ [2939/3226] Built Schrijver.SineMoments (5.2s)
+✔ [2940/3226] Built Schrijver.Fuse (4.3s)
+✔ [2941/3226] Built Schrijver.Fast19Layer11 (119s)
+✔ [2942/3226] Built Schrijver.TotalMean (5.8s)
+✔ [2943/3226] Built Schrijver.Pieces (5.8s)
+✔ [2944/3226] Built Schrijver.MeanEstimate (6.0s)
+✔ [2945/3226] Built Schrijver.MassBound (9.9s)
+✔ [2946/3226] Built Schrijver.FibreCounts (4.3s)
+✔ [2947/3226] Built Schrijver.BoxLower (4.5s)
+✔ [2948/3226] Built Schrijver.Region (4.3s)
+✔ [2949/3226] Built Schrijver.RowTotal (3.9s)
+✔ [2950/3226] Built Schrijver.CircleReplace (5.2s)
+✔ [2951/3226] Built Schrijver.Bell (4.2s)
+✔ [2952/3226] Built Schrijver.RowCompletion (3.8s)
+✔ [2953/3226] Built Schrijver.Recenter (4.3s)
+✔ [2954/3226] Built Schrijver.CircleSpread (4.2s)
+✔ [2955/3226] Built Schrijver.CoreBound (4.7s)
+✔ [2956/3226] Built Schrijver.TurnIntegral (4.9s)
+✔ [2957/3226] Built Schrijver.CenterFormula (5.1s)
+✔ [2958/3226] Built Schrijver.ThinBound (6.9s)
+✔ [2959/3226] Built Schrijver.Gap (5.5s)
+✔ [2960/3226] Built Schrijver.Rotation (4.8s)
+✔ [2961/3226] Built Schrijver.GaussianUpper (6.1s)
+✔ [2962/3226] Built Schrijver.InternalBound (4.6s)
+✔ [2963/3226] Built Schrijver.BeamPair (5.9s)
+✔ [2964/3226] Built Schrijver.PeriodForm (19s)
+✔ [2965/3226] Built Schrijver.Margin (10s)
+✔ [2966/3226] Built Schrijver.Dark (8.5s)
+✔ [2967/3226] Built Schrijver.ShortLower (7.3s)
+✔ [2968/3226] Built Schrijver.ExtremePair (6.4s)
+✔ [2969/3226] Built Schrijver.Outside (7.0s)
+✔ [2970/3226] Built Schrijver.ScaleThree (7.2s)
+✔ [2971/3226] Built Schrijver.SplitIntegral (4.8s)
+✔ [2972/3226] Built Schrijver.RefreshThree (5.8s)
+✔ [2973/3226] Built Schrijver.Fast19Layer12 (189s)
+✔ [2974/3226] Built Schrijver.LevelLength (8.7s)
+✔ [2975/3226] Built Schrijver.Rays (6.8s)
+✔ [2976/3226] Built Schrijver.CosineFlow (7.4s)
+✔ [2977/3226] Built Schrijver.LayerLevels (8.3s)
+✔ [2978/3226] Built Schrijver.OuterArc (9.5s)
+✔ [2979/3226] Built Schrijver.NormalIntegral (11s)
+✔ [2980/3226] Built Schrijver.SlicePeak (10s)
+✔ [2981/3226] Built Schrijver.CosineSlope (7.0s)
+✔ [2982/3226] Built Schrijver.RayBound (8.1s)
+✔ [2983/3226] Built Schrijver.SliceArea (15s)
+✔ [2984/3226] Built Schrijver.PointTriangle (7.6s)
+✔ [2985/3226] Built Schrijver.OneCoordinate (7.8s)
+✔ [2986/3226] Built Schrijver.CircleTriangleBound (8.2s)
+✔ [2987/3226] Built Schrijver.SliceFamily (6.9s)
+✔ [2988/3226] Built Schrijver.Remaining (15s)
+✔ [2989/3226] Built Schrijver.MarginalIntegral (8.7s)
+✔ [2990/3226] Built Schrijver.CliqueCost (8.9s)
+✔ [2991/3226] Built Schrijver.EdgeEnergy (7.3s)
+✔ [2992/3226] Built Schrijver.CosineCompare (11s)
+✔ [2993/3226] Built Schrijver.CliqueRecur (11s)
+✔ [2994/3226] Built Schrijver.EdgeSlice (13s)
+✔ [2995/3226] Built Schrijver.SmallI (18s)
+✔ [2996/3226] Built Schrijver.AdjustedMass (16s)
+✔ [2997/3226] Built Schrijver.UniformI (15s)
+✔ [2998/3226] Built Schrijver.StripIntegral (29s)
+✔ [2999/3226] Built Schrijver.AbsoluteBase (32s)
+✔ [3000/3226] Built Schrijver.TailClique (13s)
+✔ [3001/3226] Built Schrijver.Fast19Layer13 (320s)
+✔ [3002/3226] Built Schrijver.FillIntegral (12s)
+✔ [3003/3226] Built Schrijver.MissingEnergy (13s)
+✔ [3004/3226] Built Schrijver.GroundShift (12s)
+✔ [3005/3226] Built Schrijver.GroundResidual (9.4s)
+✔ [3006/3226] Built Schrijver.AffineCharge (8.8s)
+✔ [3007/3226] Built Schrijver.RadiusControl (10s)
+✔ [3008/3226] Built Schrijver.ChargeStep (13s)
+✔ [3009/3226] Built Schrijver.FillGaps (7.5s)
+✔ [3010/3226] Built Schrijver.IntegralComparison (8.6s)
+✔ [3011/3226] Built Schrijver.Fast19 (234s)
+✔ [3012/3226] Built Schrijver.Fast15 (20s)
+✔ [3013/3226] Built Schrijver.Tournaments (24s)
+✔ [3014/3226] Built Schrijver.GraphValues (25s)
+✔ [3015/3226] Built Schrijver.Tests (13s)
+✔ [3016/3226] Built Schrijver.BaseTerm (15s)
+✔ [3017/3226] Built Schrijver.Delete (7.0s)
+✔ [3018/3226] Built Schrijver.Block (8.8s)
+✔ [3019/3226] Built Schrijver.Slope (7.7s)
+✔ [3020/3226] Built Schrijver.Harmonic (8.9s)
+✔ [3021/3226] Built Schrijver.Shift (8.7s)
+✔ [3022/3226] Built Schrijver.XSums (6.3s)
+✔ [3023/3226] Built Schrijver.OpenVertex (5.2s)
+✔ [3024/3226] Built Schrijver.Bridge (6.6s)
+✔ [3025/3226] Built Schrijver.Angular (7.4s)
+✔ [3026/3226] Built Schrijver.FactorX (9.9s)
+✔ [3027/3226] Built Schrijver.ThirdParams (11s)
+✔ [3028/3226] Built Schrijver.Comparison (8.1s)
+✔ [3029/3226] Built Schrijver.Kappa (7.7s)
+✔ [3030/3226] Built Schrijver.Strict (12s)
+✔ [3031/3226] Built Schrijver.Decompose (11s)
+✔ [3032/3226] Built Schrijver.LastStep (29s)
+✔ [3033/3226] Built Schrijver.FullIntegral (29s)
+✔ [3034/3226] Built Schrijver.FullDerivative (14s)
+✔ [3035/3226] Built Schrijver.VBounds (16s)
+✔ [3036/3226] Built Schrijver.RFall (6.8s)
+✔ [3037/3226] Built Schrijver.FullMono (7.0s)
+✔ [3038/3226] Built Schrijver.Blend (7.0s)
+✔ [3039/3226] Built Schrijver.Profile (9.3s)
+✔ [3040/3226] Built Schrijver.FullGain (11s)
+✔ [3041/3226] Built Schrijver.TwoSlots (12s)
+✔ [3042/3226] Built Schrijver.Neighbour (13s)
+✔ [3043/3226] Built Schrijver.ProxyDiff (13s)
+✔ [3044/3226] Built Schrijver.ProxyGap (23s)
+✔ [3045/3226] Built Schrijver.PrevB (22s)
+✔ [3046/3226] Built Schrijver.Gaps (22s)
+✔ [3047/3226] Built Schrijver.Extra (19s)
+✔ [3048/3226] Built Schrijver.AllTests (18s)
+✔ [3049/3226] Built Schrijver.Universal (18s)
+✔ [3050/3226] Built Schrijver.Gain (15s)
+✔ [3051/3226] Built Schrijver.HalfRate (15s)
+✔ [3052/3226] Built Schrijver.FullLog (12s)
+✔ [3053/3226] Built Schrijver.Cost (12s)
+✔ [3054/3226] Built Schrijver.HalfStep (9.7s)
+✔ [3055/3226] Built Schrijver.PartialQ (10s)
+✔ [3056/3226] Built Schrijver.RowAngle (16s)
+✔ [3057/3226] Built Schrijver.ExtraZero (16s)
+✔ [3058/3226] Built Schrijver.RadialMean (10s)
+✔ [3059/3226] Built Schrijver.Individual (10s)
+✔ [3060/3226] Built Schrijver.GapOpen (9.2s)
+✔ [3061/3226] Built Schrijver.Half (9.8s)
+✔ [3062/3226] Built Schrijver.Correction (13s)
+✔ [3063/3226] Built Schrijver.FourPrice (13s)
+✔ [3064/3226] Built Schrijver.Entry (17s)
+✔ [3065/3226] Built Schrijver.GapSum (18s)
+✔ [3066/3226] Built Schrijver.RadialCost (15s)
+✔ [3067/3226] Built Schrijver.OpenGain (15s)
+✔ [3068/3226] Built Schrijver.Many (14s)
+✔ [3069/3226] Built Schrijver.ShortTable (15s)
+✔ [3070/3226] Built Schrijver.SimplePhi (13s)
+✔ [3071/3226] Built Schrijver.HControl (14s)
+✔ [3072/3226] Built Schrijver.CorrCost (12s)
+✔ [3073/3226] Built Schrijver.Third (12s)
+✔ [3074/3226] Built Schrijver.FullBudget (13s)
+✔ [3075/3226] Built Schrijver.ShortMono (13s)
+✔ [3076/3226] Built Schrijver.PhiLower (13s)
+✔ [3077/3226] Built Schrijver.ImproveOne (13s)
+✔ [3078/3226] Built Schrijver.FullDelete (14s)
+✔ [3079/3226] Built Schrijver.ThirdGain (14s)
+✔ [3080/3226] Built Schrijver.PhiMove (26s)
+✔ [3081/3226] Built Schrijver.OuterTest (27s)
+✔ [3082/3226] Built Schrijver.SharpShare (16s)
+✔ [3083/3226] Built Schrijver.TwoCost (16s)
+✔ [3084/3226] Built Schrijver.Common (15s)
+✔ [3085/3226] Built Schrijver.FullPair (15s)
+✔ [3086/3226] Built Schrijver.Descent (7.9s)
+✔ [3087/3226] Built Schrijver.Leaves (8.3s)
+✔ [3088/3226] Built Schrijver.OnlyOpen (7.6s)
+✔ [3089/3226] Built Schrijver.Prices (7.4s)
+✔ [3090/3226] Built Schrijver.AllPairs (6.7s)
+✔ [3091/3226] Built Schrijver.RegularStep (7.1s)
+✔ [3092/3226] Built Schrijver.Maxima (7.7s)
+✔ [3093/3226] Built Schrijver.TriangleBound (8.3s)
+✔ [3094/3226] Built Schrijver.Regular (7.7s)
+✔ [3095/3226] Built Schrijver.Cliques (7.7s)
+✔ [3096/3226] Built Schrijver.Row (16s)
+✔ [3097/3226] Built Schrijver.Stage (17s)
+✔ [3098/3226] Built Schrijver.EntryGain (9.9s)
+✔ [3099/3226] Built Schrijver.OuterFirst (9.0s)
+✔ [3100/3226] Built Schrijver.SmallRow (10s)
+✔ [3101/3226] Built Schrijver.RowPairs (10s)
+✔ [3102/3226] Built Schrijver.BlockFour (11s)
+✔ [3103/3226] Built Schrijver.OuterRaw (11s)
+✔ [3104/3226] Built Schrijver.ThirdGraph (11s)
+✔ [3105/3226] Built Schrijver.Residual (11s)
+✔ [3106/3226] Built Schrijver.SparseGraphs (13s)
+✔ [3107/3226] Built Schrijver.OriginalOuter (14s)
+✔ [3108/3226] Built Schrijver.SameRows (11s)
+✔ [3109/3226] Built Schrijver.OriginalMargin (11s)
+✔ [3110/3226] Built Schrijver.TwinSet (12s)
+✔ [3111/3226] Built Schrijver.ThreeTwins (19s)
+✔ [3112/3226] Built Schrijver.CoreProjection (20s)
+✔ [3113/3226] Built Schrijver.BoundaryData (12s)
+✔ [3114/3226] Built Schrijver.Shrink (12s)
+✔ [3115/3226] Built Schrijver.CoreSlices (13s)
+✔ [3116/3226] Built Schrijver.OuterGeo (13s)
+✔ [3117/3226] Built Schrijver.Aggregate (7.9s)
+✔ [3118/3226] Built Schrijver.Shares (8.1s)
+✔ [3119/3226] Built Schrijver.OuterMove (6.9s)
+✔ [3120/3226] Built Schrijver.EdgeSplit (6.8s)
+✔ [3121/3226] Built Schrijver.SharpSecond (8.3s)
+✔ [3122/3226] Built Schrijver.PartialGain (8.7s)
+✔ [3123/3226] Built Schrijver.OriginalMove (7.4s)
+✔ [3124/3226] Built Schrijver.CoreBalance (7.4s)
+✔ [3125/3226] Built Schrijver.Deficit (7.7s)
+✔ [3126/3226] Built Schrijver.SharpPartial (8.0s)
+✔ [3127/3226] Built Schrijver.ExtraPrice (7.1s)
+✔ [3128/3226] Built Schrijver.FourCopies (7.2s)
+✔ [3129/3226] Built Schrijver.Precise (6.9s)
+✔ [3130/3226] Built Schrijver.CoreRatio (7.3s)
+✔ [3131/3226] Built Schrijver.Twelve (8.3s)
+✔ [3132/3226] Built Schrijver.SharpMove (8.2s)
+✔ [3133/3226] Built Schrijver.BlockBudget (8.1s)
+✔ [3134/3226] Built Schrijver.RealCells (8.6s)
+✔ [3135/3226] Built Schrijver.Margins (5.8s)
+✔ [3136/3226] Built Schrijver.TablePrice (6.5s)
+✔ [3137/3226] Built Schrijver.Price14 (10s)
+✔ [3138/3226] Built Schrijver.ThinMove (10s)
+✔ [3139/3226] Built Schrijver.Twins14 (8.1s)
+✔ [3140/3226] Built Schrijver.TwoMore (9.4s)
+✔ [3141/3226] Built Schrijver.Fourteen (5.0s)
+✔ [3142/3226] Built Schrijver.TwoMoves (6.8s)
+✔ [3143/3226] Built Schrijver.Stopping (14s)
+✔ [3144/3226] Built Schrijver.Eighteen (14s)
+✔ [3145/3226] Built Schrijver.DenseBlock (16s)
+✔ [3146/3226] Built Schrijver.ExitTotal (15s)
+✔ [3147/3226] Built Schrijver.ExitShape (12s)
+✔ [3148/3226] Built Schrijver.Hybrid (11s)
+✔ [3149/3226] Built Schrijver.Boundary (12s)
+✔ [3150/3226] Built Schrijver.HybridCutoff (9.8s)
+✔ [3151/3226] Built Schrijver.LiftTwins (10s)
+✔ [3152/3226] Built Schrijver.TwinCondition (6.5s)
+✔ [3153/3226] Built Schrijver.FrameBudget (6.1s)
+✔ [3154/3226] Built Schrijver.SmallTwins (8.8s)
+✔ [3155/3226] Built Schrijver.LiftMove (8.2s)
+✔ [3156/3226] Built Schrijver.CompletedBlock (19s)
+✔ [3157/3226] Built Schrijver.ExteriorSlopes (21s)
+✔ [3158/3226] Built Schrijver.ExteriorBounds (15s)
+✔ [3159/3226] Built Schrijver.ExteriorCeiling (20s)
+✔ [3160/3226] Built Schrijver.ClosureCost (49s)
+✔ [3161/3226] Built Schrijver.ExteriorCost (12s)
+✔ [3162/3226] Built Schrijver.MeanCost (9.3s)
+✔ [3163/3226] Built Schrijver.LocalCost (9.6s)
+✔ [3164/3226] Built Schrijver.BlockMean (18s)
+✔ [3165/3226] Built Schrijver.PinPairs (9.4s)
+✔ [3166/3226] Built Schrijver.Shuffle (9.7s)
+✔ [3167/3226] Built Schrijver.Targets (9.4s)
+✔ [3168/3226] Built Schrijver.Possible (10s)
+✔ [3169/3226] Built Schrijver.Collision (8.9s)
+✔ [3170/3226] Built Schrijver.Discount (10s)
+✔ [3171/3226] Built Schrijver.TwoRows (6.2s)
+✔ [3172/3226] Built Schrijver.Movable (6.1s)
+✔ [3173/3226] Built Schrijver.LoopMean (7.1s)
+✔ [3174/3226] Built Schrijver.CutFibre (11s)
+✔ [3175/3226] Built Schrijver.CutNorm (7.2s)
+✔ [3176/3226] Built Schrijver.LocalHalf (6.8s)
+✔ [3177/3226] Built Schrijver.BlockAverage (8.5s)
+✔ [3178/3226] Built Schrijver.Opposite (6.5s)
+✔ [3179/3226] Built Schrijver.PairCauchy (6.3s)
+✔ [3180/3226] Built Schrijver.HalfNorm (5.4s)
+✔ [3181/3226] Built Schrijver.PinnedAverage (6.1s)
+✔ [3182/3226] Built Schrijver.SplitFlags (5.0s)
+✔ [3183/3226] Built Schrijver.Crossing (6.2s)
+✔ [3184/3226] Built Schrijver.SplitResponse (5.6s)
+✔ [3185/3226] Built Schrijver.ClosureBound (6.2s)
+✔ [3186/3226] Built Schrijver.Positions (6.2s)
+✔ [3187/3226] Built Schrijver.Realize (8.4s)
+✔ [3188/3226] Built Schrijver.EndpointLoad (8.5s)
+✔ [3189/3226] Built Schrijver.OneAssignment (13s)
+✔ [3190/3226] Built Schrijver.ExteriorAverage (25s)
+✔ [3191/3226] Built Schrijver.Sealed (13s)
+✔ [3192/3226] Built Schrijver.SealBudget (11s)
+✔ [3193/3226] Built Schrijver.ExteriorMove (12s)
+✔ [3194/3226] Built Schrijver.ClosedOnly (12s)
+✔ [3195/3226] Built Schrijver.ProperBudget (14s)
+✔ [3196/3226] Built Schrijver.FarUpper (12s)
+✔ [3197/3226] Built Schrijver.CliquePrice (17s)
+✔ [3198/3226] Built Schrijver.PriceOrder (15s)
+✔ [3199/3226] Built Schrijver.NarrowCase (12s)
+✔ [3200/3226] Built Schrijver.SharpReduction (15s)
+✔ [3201/3226] Built Schrijver.TournamentLower (13s)
+✔ [3202/3226] Built Schrijver.GlobalPrices (12s)
+✔ [3203/3226] Built Schrijver.PriceSlope (11s)
+✔ [3204/3226] Built Schrijver.ChargeMargin (21s)
+✔ [3205/3226] Built Schrijver.BillMargin (15s)
+✔ [3206/3226] Built Schrijver.DegreeMargin (12s)
+✔ [3207/3226] Built Schrijver.ConfinedSets (20s)
+✔ [3208/3226] Built Schrijver.StarIntegral (15s)
+✔ [3209/3226] Built Schrijver.SupportScale (16s)
+✔ [3210/3226] Built Schrijver.LogMass (21s)
+✔ [3211/3226] Built Schrijver.ShortResidual (22s)
+✔ [3212/3226] Built Schrijver.CoverIntegral (8.8s)
+✔ [3213/3226] Built Schrijver.PowerDecay (9.2s)
+✔ [3214/3226] Built Schrijver.Threshold (10s)
+✔ [3215/3226] Built Schrijver.ResidualCover (10s)
+✔ [3216/3226] Built Schrijver.LastError (17s)
+✔ [3217/3226] Built Schrijver.UnitCost (17s)
+✔ [3218/3226] Built Schrijver.CommonCount (17s)
+✔ [3219/3226] Built Schrijver.AnchoredError (14s)
+✔ [3220/3226] Built Schrijver.ErrorScale (13s)
+✔ [3221/3226] Built Schrijver.TwoRates (13s)
+✔ [3222/3226] Built Schrijver.TotalOutside (12s)
+✔ [3223/3226] Built Schrijver.ConjectureB (11s)
+✔ [3224/3226] Built Schrijver.SchrijverArcs (12s)
+ℹ [3225/3226] Built Schrijver (13s)
+info: Schrijver.lean:28:0: 'Schrijver.sharp_degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:29:0: 'Schrijver.sharp_of_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:30:0: 'Schrijver.equality_of_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:31:0: 'Schrijver.by_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:32:0: 'Schrijver.target_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:33:0: 'Schrijver.ClosedPart.epsilon_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:34:0: 'Schrijver.Score.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:35:0: 'Schrijver.Score.ways_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:36:0: 'Schrijver.Score.tournament3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:37:0: 'Schrijver.Score.tournament5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:38:0: 'Schrijver.Score.tournament7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:39:0: 'Schrijver.Score.tournament9' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:40:0: 'Schrijver.Score.tournament11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:41:0: 'Schrijver.Score.tournament13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:42:0: 'Schrijver.Scalar.low_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:43:0: 'Schrijver.Scalar.finite_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:44:0: 'Schrijver.Scalar.finite_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:45:0: 'Schrijver.Scalar.at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:46:0: 'Schrijver.Scalar.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:47:0: 'Schrijver.Scalar.no_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:48:0: 'Schrijver.Scalar.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:49:0: 'Schrijver.Deletion.mixture_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:50:0: 'Schrijver.Deletion.second_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:51:0: 'Schrijver.Deletion.third_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:52:0: 'Schrijver.Deletion.second_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:53:0: 'Schrijver.Deletion.different_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:54:0: 'Schrijver.Deletion.third_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:55:0: 'Schrijver.Open.local_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:56:0: 'Schrijver.Open.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:57:0: 'Schrijver.Open.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:58:0: 'Schrijver.Open.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:59:0: 'Schrijver.Open.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:60:0: 'Schrijver.Open.sharp_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:61:0: 'Schrijver.Scalar.openSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:62:0: 'Schrijver.Scalar.r_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:63:0: 'Schrijver.Scalar.beta_pot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:64:0: 'Schrijver.Binomial.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:65:0: 'Schrijver.Binomial.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:66:0: 'Schrijver.Scalar.mixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:67:0: 'Schrijver.Angle.H_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:68:0: 'Schrijver.Angle.mixed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:69:0: 'Schrijver.Angle.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:70:0: 'Schrijver.Angle.comparison_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:71:0: 'Schrijver.Angle.end_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:72:0: 'Schrijver.Angle.two_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:73:0: 'Schrijver.Angle.full_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:74:0: 'Schrijver.Angle.blend_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:75:0: 'Schrijver.Angle.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:76:0: 'Schrijver.Angle.finite_full_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:77:0: 'Schrijver.Angle.finite_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:78:0: 'Schrijver.Wallis.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:79:0: 'Schrijver.Wallis.wallis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:80:0: 'Schrijver.Harmonic.harmonic_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:81:0: 'Schrijver.Profile.lower_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:82:0: 'Schrijver.Profile.upper_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:83:0: 'Schrijver.Profile.base_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:84:0: 'Schrijver.Profile.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:85:0: 'Schrijver.Profile.T_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:86:0: 'Schrijver.Profile.r_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:87:0: 'Schrijver.Profile.r_fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:88:0: 'Schrijver.Profile.proxy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:89:0: 'Schrijver.Profile.proxy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:90:0: 'Schrijver.Profile.potential_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:91:0: 'Schrijver.Profile.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:92:0: 'Schrijver.Profile.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:93:0: 'Schrijver.Scalar.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:94:0: 'Schrijver.Scalar.beta_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:95:0: 'Schrijver.Scalar.sum_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:96:0: 'Schrijver.Scalar.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:97:0: 'Schrijver.Scalar.all_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:98:0: 'Schrijver.Angle.all_full_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:99:0: 'Schrijver.Angle.all_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:100:0: 'Schrijver.Angle.half_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:101:0: 'Schrijver.Angle.half_neighbour' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:102:0: 'Schrijver.Patterns.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:103:0: 'Schrijver.Port.keep_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:104:0: 'Schrijver.Port.all_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:105:0: 'Schrijver.Port.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:106:0: 'Schrijver.Port.mu_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:107:0: 'Schrijver.Port.two_colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:108:0: 'Schrijver.Port.cross_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:109:0: 'Schrijver.Loop.directions_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:110:0: 'Schrijver.Loop.double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:111:0: 'Schrijver.Loop.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:112:0: 'Schrijver.Loop.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:113:0: 'Schrijver.Loop.F_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:114:0: 'Schrijver.Loop.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:115:0: 'Schrijver.Loop.equal_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:116:0: 'Schrijver.Loop.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:117:0: 'Schrijver.Loop.terminal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:118:0: 'Schrijver.Loop.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:119:0: 'Schrijver.Loop.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:120:0: 'Schrijver.Angle.holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:121:0: 'Schrijver.Angle.full_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:122:0: 'Schrijver.Loop.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:123:0: 'Schrijver.Loop.average_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:124:0: 'Schrijver.Loop.gain_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:125:0: 'Schrijver.Loop.cost_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:126:0: 'Schrijver.Loop.open_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:127:0: 'Schrijver.Loop.full_lb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:128:0: 'Schrijver.Loop.full_with_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:129:0: 'Schrijver.Loop.blend_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:130:0: 'Schrijver.Loop.full_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:131:0: 'Schrijver.Loop.regular_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:132:0: 'Schrijver.Loop.regular_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:133:0: 'Schrijver.Loop.slack_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:134:0: 'Schrijver.Loop.sharp_of_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:135:0: 'Schrijver.regular_noncomplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:136:0: 'Schrijver.sharp_regular_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:137:0: 'Schrijver.sharp_regular_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:138:0: 'Schrijver.Loop.all_open_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:139:0: 'Schrijver.Loop.all_pair_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:140:0: 'Schrijver.Loop.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:141:0: 'Schrijver.Loop.Plateau.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:142:0: 'Schrijver.Loop.Block.row_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:143:0: 'Schrijver.Angle.entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:144:0: 'Schrijver.Angle.many_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:145:0: 'Schrijver.Loop.Stage.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:146:0: 'Schrijver.Loop.Stage.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:147:0: 'Schrijver.Loop.Stage.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:148:0: 'Schrijver.Loop.Block.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:149:0: 'Schrijver.Loop.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:150:0: 'Schrijver.sparse_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:151:0: 'Schrijver.sharp_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:152:0: 'Schrijver.sharp_sparse_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:153:0: 'Schrijver.sharp_degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:154:0: 'Schrijver.Patterns.Valid.partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:155:0: 'Schrijver.Patterns.singleton_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:156:0: 'Schrijver.Loop.Special.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:157:0: 'Schrijver.Loop.Special.log_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:158:0: 'Schrijver.Open.pooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:159:0: 'Schrijver.Deletion.third_params' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:160:0: 'Schrijver.Loop.Third.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:161:0: 'Schrijver.Loop.Third.recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:162:0: 'Schrijver.Loop.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:163:0: 'Schrijver.Loop.Block.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:164:0: 'Schrijver.Loop.Residual.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:165:0: 'Schrijver.Loop.Residual.twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:166:0: 'Schrijver.Triangle.cyclic_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:167:0: 'Schrijver.Triangle.count_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:168:0: 'Schrijver.Triangle.Missing.exact_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:169:0: 'Schrijver.Triangle.Missing.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:170:0: 'Schrijver.Loop.TwinSet.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:171:0: 'Schrijver.Loop.TwinSet.tri_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:172:0: 'Schrijver.Loop.corr_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:173:0: 'Schrijver.Loop.active_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:174:0: 'Schrijver.Loop.TwinSet.partial_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:175:0: 'Schrijver.Loop.TwinSet.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:176:0: 'Schrijver.Scalar.short_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:177:0: 'Schrijver.Scalar.four_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:178:0: 'Schrijver.Loop.TwinSet.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:179:0: 'Schrijver.Loop.Residual.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:180:0: 'Schrijver.low_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:181:0: 'Schrijver.sharp_degree_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:182:0: 'Schrijver.conjectureB_degree_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:183:0: 'Schrijver.equality_degree_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:184:0: 'Schrijver.sharp_low_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:185:0: 'Schrijver.Score.grouped_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:186:0: 'Schrijver.Score.find_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:187:0: 'Schrijver.Score.collect_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:188:0: 'Schrijver.Score.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:189:0: 'Schrijver.Fast15.tournament15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:190:0: 'Schrijver.Loop.TwinSet.bonus_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:191:0: 'Schrijver.Loop.TwinSet.precise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:192:0: 'Schrijver.Scalar.prices14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:193:0: 'Schrijver.Scalar.enough14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:194:0: 'Schrijver.Loop.TwinSet.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:195:0: 'Schrijver.Loop.Residual.sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:196:0: 'Schrijver.enough_upto14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:197:0: 'Schrijver.slack14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:198:0: 'Schrijver.sharp_degree_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:199:0: 'Schrijver.conjectureB_degree_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:200:0: 'Schrijver.equality_degree_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:201:0: 'Schrijver.sharp14' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:202:0: 'Schrijver.Port.orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:203:0: 'Schrijver.Port.reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:204:0: 'Schrijver.Port.Pairs.class_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:205:0: 'Schrijver.Loop.dual_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:206:0: 'Schrijver.Loop.loose_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:207:0: 'Schrijver.Loop.flags_reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:208:0: 'Schrijver.Loop.active_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:209:0: 'Schrijver.Loop.State.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:210:0: 'Schrijver.Loop.admissible_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:211:0: 'Schrijver.Loop.state_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:212:0: 'Schrijver.Loop.states_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:213:0: 'Schrijver.Rows.spread_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:214:0: 'Schrijver.Rows.spread_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:215:0: 'Schrijver.Rows.smooth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:216:0: 'Schrijver.Rows.weighted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:217:0: 'Schrijver.Rows.spread_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:218:0: 'Schrijver.Transfer.Twins.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:219:0: 'Schrijver.Transfer.Twins.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:220:0: 'Schrijver.Transfer.Twins.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:221:0: 'Schrijver.Transfer.Board.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:222:0: 'Schrijver.Transfer.Board.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:223:0: 'Schrijver.Transfer.total_directed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:224:0: 'Schrijver.Transfer.complete_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:225:0: 'Schrijver.Transfer.pieces_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:226:0: 'Schrijver.Transfer.filled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:227:0: 'Schrijver.Transfer.total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:228:0: 'Schrijver.Transfer.core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:229:0: 'Schrijver.Transfer.thin_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:230:0: 'Schrijver.Transfer.dir_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:231:0: 'Schrijver.Loop.TwinSet.project_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:232:0: 'Schrijver.Loop.TwinSet.small_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:233:0: 'Schrijver.Loop.TwinSet.all_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:234:0: 'Schrijver.Loop.edge_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:235:0: 'Schrijver.Loop.TwinSet.edge_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:236:0: 'Schrijver.Loop.TwinSet.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:237:0: 'Schrijver.Loop.TwinSet.thin_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:238:0: 'Schrijver.Loop.term_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:239:0: 'Schrijver.Loop.full_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:240:0: 'Schrijver.Loop.TwinSet.thin_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:241:0: 'Schrijver.Loop.g_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:242:0: 'Schrijver.Loop.gain_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:243:0: 'Schrijver.Loop.TwinSet.stronger_precise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:244:0: 'Schrijver.Scalar.d16k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:245:0: 'Schrijver.Scalar.d18k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:246:0: 'Schrijver.Scalar.d18k6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:247:0: 'Schrijver.Loop.TwinSet.deg16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:248:0: 'Schrijver.Loop.TwinSet.deg18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:249:0: 'Schrijver.sharp_upto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:250:0: 'Schrijver.Scalar.count17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:251:0: 'Schrijver.Scalar.count19' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:252:0: 'Schrijver.enough_upto18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:253:0: 'Schrijver.Loop.Residual.twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:254:0: 'Schrijver.sharp_degree_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:255:0: 'Schrijver.sharp_degree_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:256:0: 'Schrijver.equality_degree_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:257:0: 'Schrijver.conjectureB_degree_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:258:0: 'Schrijver.sharp18' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:259:0: 'Schrijver.Open.remG_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:260:0: 'Schrijver.Open.shift_higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:261:0: 'Schrijver.Open.pot_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:262:0: 'Schrijver.Loop.total_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:263:0: 'Schrijver.Loop.left_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:264:0: 'Schrijver.Loop.savings_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:265:0: 'Schrijver.Loop.simple_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:266:0: 'Schrijver.Loop.large_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:267:0: 'Schrijver.Loop.TwinSet.deficit_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:268:0: 'Schrijver.Loop.TwinSet.double_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:269:0: 'Schrijver.Loop.TwinSet.even_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:270:0: 'Schrijver.Angle.chi_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:271:0: 'Schrijver.Angle.upper_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:272:0: 'Schrijver.Angle.lower_logH' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:273:0: 'Schrijver.Loop.scalar_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:274:0: 'Schrijver.Loop.full_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:275:0: 'Schrijver.Loop.outer_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:276:0: 'Schrijver.Loop.Stage.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:277:0: 'Schrijver.Loop.TwinSet.miss_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:278:0: 'Schrijver.Loop.TwinSet.next_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:279:0: 'Schrijver.Loop.TwinSet.outer_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:280:0: 'Schrijver.Loop.Stage.original_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:281:0: 'Schrijver.Loop.original_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:282:0: 'Schrijver.Loop.original_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:283:0: 'Schrijver.Loop.scalar_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:284:0: 'Schrijver.Loop.TwinSet.original_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:285:0: 'Schrijver.Loop.max_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:286:0: 'Schrijver.Loop.dense_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:287:0: 'Schrijver.Loop.TwinSet.miss_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:288:0: 'Schrijver.Loop.TwinSet.cut_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:289:0: 'Schrijver.Loop.TwinSet.all_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:290:0: 'Schrijver.Loop.DenseBlock.individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:291:0: 'Schrijver.Loop.DenseBlock.open_or_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:292:0: 'Schrijver.Loop.DenseBlock.core_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:293:0: 'Schrijver.Loop.hybrid_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:294:0: 'Schrijver.Loop.Residual.small_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:295:0: 'Schrijver.Loop.dense_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:296:0: 'Schrijver.TrueTwins.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:297:0: 'Schrijver.small_twins_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:298:0: 'Schrijver.sharp_small_twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:299:0: 'Schrijver.Network.Paired.red_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:300:0: 'Schrijver.Network.Paired.blue_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:301:0: 'Schrijver.Network.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:302:0: 'Schrijver.Network.rejoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:303:0: 'Schrijver.Network.Filling.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:304:0: 'Schrijver.Network.attached_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:305:0: 'Schrijver.Subdivision.Frame.suppress' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:306:0: 'Schrijver.Subdivision.BlockEnd.cut_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:307:0: 'Schrijver.Loop.open_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:308:0: 'Schrijver.Subdivision.BlockEnd.lift_twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:309:0: 'Schrijver.Subdivision.BlockEnd.completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:310:0: 'Schrijver.Exterior.Data.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:311:0: 'Schrijver.Exterior.dec_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:312:0: 'Schrijver.Exterior.Data.strict_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:313:0: 'Schrijver.Exterior.Block.local_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:314:0: 'Schrijver.Exterior.Block.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:315:0: 'Schrijver.Cutset.Selections.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:316:0: 'Schrijver.Cutset.loop_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:317:0: 'Schrijver.Cutset.block_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:318:0: 'Schrijver.Cutset.pins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:319:0: 'Schrijver.Cutset.response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:320:0: 'Schrijver.Cutset.opp_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:321:0: 'Schrijver.Cutset.pin_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:322:0: 'Schrijver.Cutset.pair_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:323:0: 'Schrijver.Cutset.load_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:324:0: 'Schrijver.Cutset.split_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:325:0: 'Schrijver.Cutset.Division.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:326:0: 'Schrijver.Cutset.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:327:0: 'Schrijver.Cutset.one_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:328:0: 'Schrijver.Closure.local_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:329:0: 'Schrijver.Closure.network_CS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:330:0: 'Schrijver.Closure.closed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:331:0: 'Schrijver.Closure.factor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:332:0: 'Schrijver.Cutset.exterior_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:333:0: 'Schrijver.Cutset.exterior_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:334:0: 'Schrijver.Cutset.exterior_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:335:0: 'Schrijver.Loop.closed_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:336:0: 'Schrijver.Loop.far_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:337:0: 'Schrijver.Loop.proper_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:338:0: 'Schrijver.Loop.near_or_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:339:0: 'Schrijver.far_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:340:0: 'Schrijver.far_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:341:0: 'Schrijver.far_even_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:342:0: 'Schrijver.far_no_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:343:0: 'Schrijver.reduction_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:344:0: 'Schrijver.Loop.universal_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:345:0: 'Schrijver.Loop.clique_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:346:0: 'Schrijver.Loop.clique_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:347:0: 'Schrijver.Loop.next_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:348:0: 'Schrijver.Loop.previous_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:349:0: 'Schrijver.Loop.price20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:350:0: 'Schrijver.Loop.major_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:351:0: 'Schrijver.Loop.DenseBlock.narrow_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:352:0: 'Schrijver.Loop.narrow_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:353:0: 'Schrijver.off_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:354:0: 'Schrijver.sharp_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:355:0: 'Schrijver.strict_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:356:0: 'Schrijver.Circular.edge_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:357:0: 'Schrijver.Circular.entry_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:358:0: 'Schrijver.Circular.kernel_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:359:0: 'Schrijver.Circular.angles_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:360:0: 'Schrijver.Circular.fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:361:0: 'Schrijver.Circular.penalty_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:362:0: 'Schrijver.Circular.node_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:363:0: 'Schrijver.Circular.sum_web_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:364:0: 'Schrijver.Circular.bad_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:365:0: 'Schrijver.Circular.sum_sign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:366:0: 'Schrijver.Circular.pair_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:367:0: 'Schrijver.Circular.mass_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:368:0: 'Schrijver.Circular.sign_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:369:0: 'Schrijver.Circular.marked_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:370:0: 'Schrijver.Circular.sine_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:371:0: 'Schrijver.Circular.tan_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:372:0: 'Schrijver.Circular.total_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:373:0: 'Schrijver.Circular.integral_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:374:0: 'Schrijver.Circular.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:375:0: 'Schrijver.Circular.region_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:376:0: 'Schrijver.Circular.integrate_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:377:0: 'Schrijver.Circular.variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:378:0: 'Schrijver.Circular.full_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:379:0: 'Schrijver.Circular.center_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:380:0: 'Schrijver.Circular.J_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:381:0: 'Schrijver.Circular.nodes_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:382:0: 'Schrijver.Circular.edges_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:383:0: 'Schrijver.Circular.gain_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:384:0: 'Schrijver.Circular.J_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:385:0: 'Schrijver.Circular.rotate_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:386:0: 'Schrijver.Circular.pin_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:387:0: 'Schrijver.Circular.signed_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:388:0: 'Schrijver.Circular.short_or_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:389:0: 'Schrijver.Circular.I_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:390:0: 'Schrijver.Circular.signed_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:391:0: 'Schrijver.Circular.extreme_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:392:0: 'Schrijver.Circular.gapWeight_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:393:0: 'Schrijver.Circular.twin_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:394:0: 'Schrijver.Circular.weight3_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:395:0: 'Schrijver.Circular.three_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:396:0: 'Schrijver.Circular.point_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:397:0: 'Schrijver.Circular.triangle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:398:0: 'Schrijver.Circular.remaining_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:399:0: 'Schrijver.Circular.ratio_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:400:0: 'Schrijver.Circular.rate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:401:0: 'Schrijver.Circular.uniform_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:402:0: 'Schrijver.Circular.fifteen_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:403:0: 'Schrijver.Circular.outside_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:404:0: 'Schrijver.Circular.signed_clique_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:405:0: 'Schrijver.Circular.enough_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:406:0: 'Schrijver.Circular.enough_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:407:0: 'Schrijver.regular_tournament_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:408:0: 'Schrijver.true_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:409:0: 'Schrijver.prices_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:410:0: 'Schrijver.sharp_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:411:0: 'Schrijver.sharp_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:412:0: 'Schrijver.sharp_even_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:413:0: 'Schrijver.sharp_no_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:414:0: 'Schrijver.only_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:415:0: 'Schrijver.Marginal.level_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:416:0: 'Schrijver.Marginal.Test.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:417:0: 'Schrijver.Marginal.one_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:418:0: 'Schrijver.Marginal.Family.marginal_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:419:0: 'Schrijver.Marginal.marginal_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:420:0: 'Schrijver.Marginal.slice_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:421:0: 'Schrijver.Marginal.normal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:422:0: 'Schrijver.Marginal.cosine_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:423:0: 'Schrijver.Marginal.log_cosine_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:424:0: 'Schrijver.Circular.form_log_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:425:0: 'Schrijver.Circular.adjusted_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:426:0: 'Schrijver.Circular.adjusted_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:427:0: 'Schrijver.Circular.strip_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:428:0: 'Schrijver.Circular.fill_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:429:0: 'Schrijver.Circular.grounded_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:430:0: 'Schrijver.Circular.grounded_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:431:0: 'Schrijver.Circular.ground_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:432:0: 'Schrijver.Circular.affine_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:433:0: 'Schrijver.Circular.control_of_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:434:0: 'Schrijver.Circular.edge_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:435:0: 'Schrijver.Circular.bill_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:436:0: 'Schrijver.Circular.bill_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:437:0: 'Schrijver.Circular.J_confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:438:0: 'Schrijver.Circular.price_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:439:0: 'Schrijver.Circular.bill_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:440:0: 'Schrijver.Circular.tax_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:441:0: 'Schrijver.Circular.per_vertex_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:442:0: 'Schrijver.Circular.narrow_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:443:0: 'Schrijver.Circular.compare_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:444:0: 'Schrijver.Circular.absorb_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:445:0: 'Schrijver.Circular.strict_of_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:446:0: 'Schrijver.Circular.star_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:447:0: 'Schrijver.Circular.cover_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:448:0: 'Schrijver.Circular.clique_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:449:0: 'Schrijver.Circular.cover_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:450:0: 'Schrijver.Circular.Sparse.cover_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:451:0: 'Schrijver.Circular.count_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:452:0: 'Schrijver.Circular.Sparse.common_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:453:0: 'Schrijver.Circular.Sparse.one_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:454:0: 'Schrijver.Circular.unit_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:455:0: 'Schrijver.Circular.rate_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:456:0: 'Schrijver.Circular.Sparse.one_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:457:0: 'Schrijver.Circular.Sparse.outer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:458:0: 'Schrijver.Circular.Sparse.outer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:459:0: 'Schrijver.Circular.step_lite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:460:0: 'Schrijver.Circular.cubic_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:461:0: 'Schrijver.Circular.late_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:462:0: 'Schrijver.Circular.step_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:463:0: 'Schrijver.Circular.step_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:464:0: 'Schrijver.Circular.two_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:465:0: 'Schrijver.Circular.Sparse.after_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:466:0: 'Schrijver.Circular.total_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:467:0: 'Schrijver.strict_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:468:0: 'Schrijver.sharp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:469:0: 'Schrijver.conjectureB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:470:0: 'Schrijver.equality_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:471:0: 'Schrijver.schrijver' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:472:0: 'Schrijver.incoming_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:473:0: 'Schrijver.arcs_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:474:0: 'Schrijver.arcCount_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Schrijver.lean:475:0: 'Schrijver.schrijver_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3226 jobs).
